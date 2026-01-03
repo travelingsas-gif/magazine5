@@ -1,0 +1,7 @@
+{
+  "name": "CleanManage",
+  "description": "A comprehensive PWA for hotel inventory, order management, and facility maintenance with AI-powered inventory counting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
